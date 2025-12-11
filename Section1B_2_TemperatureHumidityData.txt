@@ -1,0 +1,34 @@
+This file contains the 25 temperature and humidity measurements for your data, use it 
+for the DHT11 analysis. On Canvas there is another MATLAB script for further help with this section. 
+
+Note that temperature data is in deg Celsius and humidity is in percent relative humidity.
+To load this data into MATLAB copy the following 3 lines into your script: 
+data = table2array(readtable('Section1B_2_TemperatureHumidityData.txt', 'Delimiter', ',', 'NumHeaderLines', 9, 'ConsecutiveDelimiters', 'join')); 
+temp = data(:,1); 
+humi = data(:,2); 
+
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4700e+01,0010
+2.4600e+01,0010
+2.4600e+01,0010
+2.4700e+01,0010
+2.4700e+01,0010
